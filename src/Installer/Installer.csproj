@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><OutputType>WinExe</OutputType><TargetFramework>net8.0-windows</TargetFramework><UseWPF>true</UseWPF><Nullable>enable</Nullable><ImplicitUsings>disable</ImplicitUsings><AssemblyName>GlassDock-Setup</AssemblyName><Version>0.1.0</Version><ApplicationIcon>../GlassDock/GlassDock.ico</ApplicationIcon></PropertyGroup>
+ <ItemGroup><EmbeddedResource Include="payload.zip" LogicalName="GlassDock.Payload" /></ItemGroup>
+</Project>
